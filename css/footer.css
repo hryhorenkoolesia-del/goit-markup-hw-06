@@ -44,10 +44,12 @@
   letter-spacing: 0.02em;
   color: #ffffff;
   margin-bottom: 16px;
+  text-align: center;
 }
 .footer-social-list {
   display: flex;
   gap: 16px;
+  justify-content: center;
 }
 .footer-social-link {
   display: flex;
@@ -166,6 +168,13 @@
 
   .footer-subscribe-input {
     width: 264px;
+  }
+  .footer-social-title {
+    text-align: left;
+  }
+
+  .footer-social-list {
+    justify-content: flex-start;
   }
 }
 @media screen and (min-width: 1158px) {
